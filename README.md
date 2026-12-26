@@ -42,4 +42,9 @@ The model is well calibrated (see calibration plot in the notebook), but it does
 - About 11.5% of test matches could not be matched to the odds files by player name.
 
 ## How to run
-pip install -r requirements.txt, add the data files, and run `tennis_elo_final.ipynb`.
+1. Install the libraries:
+   ```
+   pip install -r requirements.txt
+   ```
+2. Download the data files and place the match files in `data/` and the odds files in `odds/`.
+3. Open `final_tennis_elo.ipynb` and run it from top to bottom.

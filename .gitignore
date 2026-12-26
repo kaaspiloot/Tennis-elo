@@ -2,3 +2,4 @@
 data/
 odds/
 .ipynb_checkpoints/
+elo.py

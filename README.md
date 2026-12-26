@@ -16,17 +16,18 @@ files in "data/" and the odds files in "odds/".
 4. Bookmaker probabilities are converted from odds, with the margin removed.
 
 ## Results
-| Model | Log loss (lower is better) |
 
+| Model | Log loss (lower is better) |
+|---|---|
 | Always 50% | 0.693 |
 | Overall Elo | 0.6258 |
 | + surface Elo | 0.6230 |
 | + ranking | 0.6192 |
 
-Comparison with bookmakers on 10,295 matches found in both data sets:
+Comparison with bookmakers on 10,295 test matches with complete odds:
 
 | Source | Log loss | Accuracy |
-
+|---|---|---|
 | This model | 0.6218 | 64.9% |
 | Bookmaker average | 0.5904 | 67.7% |
 | Pinnacle | 0.5896 | 67.5% |
